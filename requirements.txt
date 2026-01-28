@@ -1,0 +1,9 @@
+flask
+markdown
+python-dotenv
+requests
+chromadb
+ollama
+beautifulsoup4
+langchain-text-splitter
+tqdm
